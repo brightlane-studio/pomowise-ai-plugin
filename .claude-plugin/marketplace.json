@@ -1,0 +1,30 @@
+{
+  "name": "pomowise",
+  "description": "Pomowise's plugin for Claude",
+  "owner": {
+    "name": "Pomowise",
+    "url": "https://pomowise.com"
+  },
+  "plugins": [
+    {
+      "name": "pomowise",
+      "displayName": "Pomowise",
+      "description": "Plan your day in Pomowise with Claude: turn what must get done into focus blocks, replan the rest of the day when it changes, and review your week",
+      "source": "./pomowise",
+      "author": {
+        "name": "Pomowise",
+        "url": "https://pomowise.com"
+      },
+      "homepage": "https://pomowise.com",
+      "license": "MIT",
+      "keywords": [
+        "pomowise",
+        "pomodoro",
+        "focus",
+        "planning",
+        "tasks",
+        "productivity"
+      ]
+    }
+  ]
+}

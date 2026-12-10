@@ -1,0 +1,31 @@
+{
+  "name": "pomowise",
+  "displayName": "Pomowise",
+  "description": "Plan your day in Pomowise with Claude: turn what must get done into focus blocks, replan the rest of the day when it changes, and review your week",
+  "author": {
+    "name": "Pomowise",
+    "url": "https://pomowise.com"
+  },
+  "homepage": "https://pomowise.com",
+  "icon": "./icon.png",
+  "documentationUrl": "https://pomowise.com",
+  "supportUrl": "https://pomowise.com/support",
+  "privacyPolicyUrl": "https://pomowise.com/privacy",
+  "termsOfServiceUrl": "https://pomowise.com/terms",
+  "license": "MIT",
+  "keywords": [
+    "pomowise",
+    "pomodoro",
+    "focus",
+    "planning",
+    "tasks",
+    "productivity"
+  ],
+  "mcpServers": {
+    "pomowise": {
+      "type": "http",
+      "url": "https://mcp.pomowise.com/"
+    }
+  },
+  "version": "1.1.0"
+}
