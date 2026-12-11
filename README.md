@@ -13,7 +13,7 @@ claude plugin marketplace add https://plugins.pomowise.com/marketplace.json
 claude plugin install pomowise@pomowise
 ```
 
-The first time Claude uses Pomowise, you sign in with the same Apple Account you use in the app. What the plugin adds, what you need and what it sends: [the plugin's README](pomowise/README.md).
+The first time Claude uses Pomowise, you sign in with the same account you use in the app: Apple, or an email and a code. What the plugin adds, what you need and what it sends: [the plugin's README](pomowise/README.md).
 
 ## Help
 

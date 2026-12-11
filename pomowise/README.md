@@ -20,7 +20,7 @@ In Claude Code, add Pomowise's marketplace, then install the plugin from it:
 ## What you need
 
 - A Pomowise account with a running trial or subscription. You start both in the Pomowise app on your iPhone.
-- To connect the Pomowise connector the first time you use it: you sign in with the same Apple Account you use in the app, and choose whether Claude may only see your data or also change it. You can end the connection at any time in the app, under Settings, Connected apps.
+- To connect the Pomowise connector the first time you use it: you sign in with the same account you use in the app: Apple, or an email and a code. Then you choose whether Claude may only see your data or also change it. You can end the connection at any time in the app, under Settings, Connected apps.
 
 ## What it sends, and where
 
